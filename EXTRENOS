@@ -1,8 +1,14 @@
 #EXTM3U
 
 
+#EXTINF:-1 tvg-logo="",
 
+#EXTINF:-1 tvg-logo="",
 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/AmRi7QrW3dEHQJf6WCnaLccr7pd.jpg",Street Fighter (2026) IMAX
+https://ok.ru/video/18324713703968
+#EXTINF:-1 tvg-logo="", Pecados (2026)
+https://ok.ru/video/18325113145888
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/taDA2WSoxxs3M4TicTX7XRZSzGP.jpg",The Hunchback, Soul of Paris (2026)
 https://ok.ru/video/18333708847648
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/eEdONSVZOE4PanWM8QeRGK0tx2A.jpg",El niño (2026)
