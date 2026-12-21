@@ -1,7 +1,8 @@
 #EXTM3U
 
 
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",el cuerpo (2026) T1
+https://ok.ru/video/17577010399820
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xMdJnFYupFBw66VPVVMJCjYfnR4.jpg",causa abierta (2026) T1
 https://ok.ru/video/17653239122508
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",ted: the animated series (2026) T1
@@ -188,11 +189,21 @@ https://ok.ru/video/17639237487180
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/7pdeNK1CUqj1yuG9VMDeynnq9xK.jpg",Los Tudor - Temporadas 3 y 4
 https://ok.ru/video/17643700619852
 -------------------------
+cotaje 
 
-
-
-
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/fJZnVzkZDY22P0VukqL7bQt5oxS.jpg",coraje T4
+https://ok.ru/video/17587449104972
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/rPV08QsxO4eW1gW25ftpDMO5oHw.jpg",coraje T3
+https://ok.ru/video/17578973006412
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/nfWKVg2qssaBmUvKJ2d8IJc3C26.jpg",coraje T2
+https://ok.ru/video/17566992370252
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/wQbX6H4N9LSsBwkzVP3Q94MlYOJ.jpg",coraje T1
+https://ok.ru/video/17566754736716
+----------------------------------
+Samurai Champloo
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/53iiVvKUG0sUH2yacfGL0qAs7qr.jpg",Samurai Champloo (2004)T1
+https://ok.ru/video/17568056085068
+-----------------------------------
 
 
 
