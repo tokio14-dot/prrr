@@ -2,11 +2,11 @@
 
 
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xMdJnFYupFBw66VPVVMJCjYfnR4.jpg",causa abierta (2026)
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xMdJnFYupFBw66VPVVMJCjYfnR4.jpg",causa abierta (2026) T1
 https://ok.ru/video/17653239122508
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",ted: the animated series (2026)
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",ted: the animated series (2026) T1
 https://ok.ru/video/17708562385484
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/AqWKBY6q5B7tE0f14KOuAWcxpdO.jpg",El problema final  (2026) tm 1
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/AqWKBY6q5B7tE0f14KOuAWcxpdO.jpg",El problema final  (2026) T1
 https://ok.ru/video/17662769433164
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/udUyr0M5CIMzYvBO28FdsTJkSSK.jpg",Star vs. las fuerzas del mal T1
 https://ok.ru/video/14606282525422
@@ -22,8 +22,7 @@ https://ok.ru/video/17660460272204
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/rCHd6NdnsRBFrpAsspNNdnr5Ayo.jpg",Pequeño demonio (2022)
 https://ok.ru/video/14992225798894
 
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/ivETkwYLeGegv1Z4aJKqJJ8dqX2.jpg",Saint Seiya (1986)
-https://ok.ru/video/14398744169198
+
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/5a9vaaLDAZTYjgfWIw7ZYhL1m1A.jpg",High School DxD (2012)
 https://ok.ru/video/14495178164974
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/lYWc786Fuz2zApsGkgyl0IfeKeu.jpg",HEROMAN (2010)
@@ -86,8 +85,14 @@ https://ok.ru/video/14600894483182
 https://ok.ru/video/14589457468142
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/dxUNSVBU03LuVSZ3rriui6a7Xvk.jpg",Jimmy Neutrón (2002)
 https://ok.ru/video/14420369935086
+
+caballeros del zodiaco 
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/ivETkwYLeGegv1Z4aJKqJJ8dqX2.jpg",Saint Seiya (1986)
+https://ok.ru/video/14398744169198
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/dhtiYYbob8saEUFWle3aWgVY28M.jpg",Los Caballeros del Zodiaco (1986)
 https://ok.ru/video/14398744169198
+
+
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/ckDgOhXdWS9TZPydx2oqYtdh1YZ.jpg",The Maxx (1995)
 https://ok.ru/video/13957610539758
                        Bright Minds
