@@ -7,6 +7,10 @@ https://ok.ru/video/17561723472460
 
 
 ----------------------------------
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/vwLbBGwSaSOCBrQPJesd4gocn3i.jpg",Caldas: El último barco (2026)T1
+https://ok.ru/video/17492669237836
+---------------------_------------
+
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/gmuXlkAxFTgy3TpWFf5cJ7Xw05c.jpg",el cuerpo (2026) T1
 https://ok.ru/video/17577010399820
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xMdJnFYupFBw66VPVVMJCjYfnR4.jpg",causa abierta (2026) T1
@@ -117,6 +121,12 @@ https://ok.ru/video/9019333806721
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/4We7k1awASPQKAjP8gO2bo862nY.jpg",Season 5 (2024)
 https://ok.ru/video/9019334199937
 #EXTINF:-1 tvg-logo="",Season 6 (2025)
+-------------------------------
+Tulsa King
+#EXTINF:-1 tvg-logo="",Tulsa King (2019)T1
+https://ok.ru/video/17470950279756
+#EXTINF:-1 tvg-logo="",Tulsa King (2022)T2
+https://ok.ru/video/17472161188428
 -------------------------------
 la orden 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/lThRYgUpFEfTyRFRRp9jS0QmMDW.jpg",The Order (2019)T2
