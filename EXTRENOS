@@ -1,6 +1,7 @@
 #EXTM3U
 
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",Primetime (2026) Sub
+https://ok.ru/video/17634869316172
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/rpP29aOKpHy1FhX8OZQdUICEs2j.jpg",Ray Gunn (2026)
 https://ok.ru/video/17714240686668
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/jFmF264G5GZDQVk0HMg1s9ZQjkJ.jpg",Otras vacaciones desastrosas (2026)
