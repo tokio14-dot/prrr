@@ -1,6 +1,9 @@
 #EXTM3U
 
 
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xMdJnFYupFBw66VPVVMJCjYfnR4.jpg",causa abierta (2026)
+https://ok.ru/video/17653239122508
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/xG2uaXJfosfKPUzO3ZkaOgECvYy.jpg",ted: the animated series (2026)
 https://ok.ru/video/17708562385484
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/AqWKBY6q5B7tE0f14KOuAWcxpdO.jpg",El problema final  (2026) tm 1
