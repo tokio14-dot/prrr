@@ -1,5 +1,19 @@
 #EXTM3U
 
+
+
+
+----------------------------------
+dragon ball
+
+#EXTINF:-1 tvg-logo="",
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/nFI492Jd9cMvG5Y0wfAHbe0lpXk.jpg",DRAGÓN BALL Z SAGA DE CELL parte 1
+https://ok.ru/video/11438384679555
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/nFI492Jd9cMvG5Y0wfAHbe0lpXk.jpg",DRAGÓN BALL Z SAGA DE CELL parte 2
+https://ok.ru/video/11828307233411
+--_----------------------------------
+
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/fGflh2dmxk2W1OLTzXQnYJbGg0.jpg",protagonista de la historia
 https://ok.ru/video/10705696983683
 ------------------------------------
