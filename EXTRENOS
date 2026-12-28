@@ -1,6 +1,7 @@
 #EXTM3U
 
-
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/dW6CyAIlQTsvdJ3bLrCxY2SSchn.jpg",Ebenezer (2026)
+https://ok.ru/video/17107848596009
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/8pTezPLXdP6wz3Vh9y0kBy6W5R1.jpg",la ladrona solitaria (2026)
 https://ok.ru/video/17580032526907
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/3MD2750CVBBju31AjaDdket8v1L.jpg",El regalo misterioso (2026)
